@@ -9,7 +9,7 @@ Piloto de DSA em português, com teoria, uma demonstração em JavaScript e um e
 ## Material da aula
 
 - [Exercício de Big O e arrays](../../exercises/12-dsa-algorithms/session-01-big-o-arrays/README.md)
-- [Exercício no GitHub](https://github.com/andredeomondes/backend-engineering-forge/blob/master/exercises/12-dsa-algorithms/session-01-big-o-arrays/README.md)
+- [Exercício no GitHub](https://github.com/andredeomondes/Forge/blob/master/exercises/12-dsa-algorithms/session-01-big-o-arrays/README.md)
 - [Big O básico no site](https://andredeomondes.dev/posts/27-javascript-big-o)
 - [Demonstração de contagem de operações](./comparar.mjs)
 - [Roteiro de narração](./src/roteiro.json)

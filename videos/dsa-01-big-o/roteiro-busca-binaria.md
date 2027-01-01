@@ -89,9 +89,9 @@
 ## Material para a descrição
 
 - [Capítulo 1 de Entendendo Algoritmos — Aditya Bhargava, Manning](https://livebook.manning.com/learn/grokking-algorithms-second-edition/chapter-1)
-- [Forge · Unidade 27 — Big O básico](https://github.com/andredeomondes/backend-engineering-forge/blob/master/exercises/01-javascript-core/unit-27-big-o-basics/README.md)
-- [Forge · DSA 01 — Big O e arrays](https://github.com/andredeomondes/backend-engineering-forge/blob/master/exercises/12-dsa-algorithms/session-01-big-o-arrays/README.md)
+- [Forge · Unidade 27 — Big O básico](https://github.com/andredeomondes/Forge/blob/master/exercises/01-javascript-core/unit-27-big-o-basics/README.md)
+- [Forge · DSA 01 — Big O e arrays](https://github.com/andredeomondes/Forge/blob/master/exercises/12-dsa-algorithms/session-01-big-o-arrays/README.md)
 - [Descrição do YouTube com os desafios e as saídas esperadas](./descricao-busca-binaria-youtube.md)
-- [Repositório Backend Engineering Forge](https://github.com/andredeomondes/backend-engineering-forge)
+- [Repositório Backend Engineering Forge](https://github.com/andredeomondes/Forge)
 
 O jogo de 1 a 100 vem do livro. O número 73 e o exemplo do serviço de pedidos são adaptações para o episódio. Os três exercícios e os casos principais vêm do Forge. As vinhetas usam o aumento de volume da série.
